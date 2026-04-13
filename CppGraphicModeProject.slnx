@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppGraphicModeProject/CppGraphicModeProject.vcxproj" Id="690feaa6-90e7-428f-9b22-c60f39969746" />
+</Solution>
